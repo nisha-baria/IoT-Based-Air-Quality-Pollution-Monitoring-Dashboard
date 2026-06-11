@@ -1,0 +1,2 @@
+Cloud Architecture: ThingSpeak IoT Platform
+Status: Local Simulation Mode Active (Hardware Emulated via Matplotlib Pipeline)
